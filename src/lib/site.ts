@@ -1,0 +1,46 @@
+export const siteConfig = {
+  name: "Cleveland Bathroom Pros",
+  tagline: "Beautiful Bathrooms. Expert Craftsmanship. Trusted Local Professionals.",
+  description:
+    "Premium bathroom remodeling contractor serving Cleveland and Northeast Ohio with custom renovations, walk-in showers, tile work, and accessibility upgrades.",
+  url: "https://www.clevelandbathroompros.com",
+  phone: "(216)-306-5343",
+  phoneHref: "tel:+12163065343",
+  email: "info@clevelandbathroompros.com",
+  location: "Cleveland, Ohio",
+  businessHours: [
+    "Monday-Friday: 8:00 AM - 6:00 PM",
+    "Saturday: 9:00 AM - 3:00 PM",
+    "Sunday: By Appointment",
+  ],
+  primaryAreas: [
+    "Cleveland",
+    "Parma",
+    "Lakewood",
+    "Strongsville",
+    "Westlake",
+    "North Olmsted",
+    "Rocky River",
+    "Euclid",
+    "Mentor",
+    "Brunswick",
+    "Medina",
+    "Beachwood",
+    "Solon",
+    "Shaker Heights",
+    "Cleveland Heights",
+    "Akron",
+    "Canton",
+  ],
+};
+
+export const navigation = [
+  { label: "Home", href: "/" },
+  { label: "Services", href: "/services" },
+  { label: "Service Areas", href: "/service-areas" },
+  { label: "Gallery", href: "/gallery" },
+  { label: "Blog", href: "/blog" },
+  { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
+  { label: "Free Estimate", href: "/free-estimate" },
+];
